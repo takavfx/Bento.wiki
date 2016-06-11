@@ -1,1 +1,4 @@
-Welcome to the Bento wiki!
+# Welcome to the Bento wiki!
+
+# Feature
+- Cache Dependency
