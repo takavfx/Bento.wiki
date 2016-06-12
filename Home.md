@@ -1,4 +1,1 @@
-# Welcome to the Bento wiki!
-
-# Feature
-- Cache Dependency
+# Documents will be added in repo.
