@@ -1,1 +1,1 @@
-# This wiki will be for collaboraters.
+# This wiki will be for collaborators.
