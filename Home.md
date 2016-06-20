@@ -1,4 +1,4 @@
 # Bento development wiki.
 
-- Before start to work on
+- Before to start
 - References
