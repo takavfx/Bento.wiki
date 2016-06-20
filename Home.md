@@ -1,1 +1,4 @@
-# This wiki will be for collaborators.
+# Bento development wiki.
+
+- Before start to work on
+- References
