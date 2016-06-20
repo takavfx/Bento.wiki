@@ -12,3 +12,6 @@ To keep development well managed, some knowledges to use Git system and GitHub s
 - "hotfix/*" branch is for emergency or quick fixing.
   - This is basically checked out from "master" branch.
   - This will be merged onto both "master" and "develop" branch.
+
+- Force push to "merge" branch is not enable to avoid troubles.
+  - You'll be pushing feature to "feature/*" branch and send pull requests to merge onto "develop" branch.
