@@ -8,4 +8,5 @@ To keep development well managed, some knowledges to use Git system and GitHub s
 - "develop" branch is the base branch we work on.
 - "feature/*" branch is for each feature and task work.
 - "hotfix/*" branch is for emergency or quick fixing.
- - This branch is basically checked out from "master" branch and will be merged both "master" and "develop" branch.
+  - This is basically checked out from "master" branch.
+  - This will be merged both "master" and "develop" branch.
