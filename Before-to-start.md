@@ -5,7 +5,7 @@ To keep development well managed, some knowledges to use Git system and GitHub s
 
 ## Rules for this project.
 - "master" branch is always release ready code.
-- "develop" branch is the base branch we work on.
+- "develop" branch is the base branch we work on. So your holding this branch must be up to date.
 - "feature/*" branch is for each feature and task work.
   - This is basically checked out from "develop" branch.
   - Thi will be merged onto "develop" branch.
