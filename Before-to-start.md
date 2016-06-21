@@ -15,3 +15,9 @@ To keep development well managed, some knowledges to use Git system and GitHub s
 
 - Force push to "merge" branch is not enable to avoid troubles.
   - You'll be pushing feature to "feature/*" branch and send pull requests to merge onto "develop" branch.
+
+## Versions
+- The versions are following vX.X.X(like v1.10.3) template.
+- Fist capital number is for number of tools, features updates.
+- Second number is for some updates related with main features and small updates.
+- Third number is for bug-fixes.
