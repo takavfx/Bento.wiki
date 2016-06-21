@@ -18,6 +18,6 @@ To keep development well managed, some knowledges to use Git system and GitHub s
 
 ## Versions
 - The versions are following vX.X.X(like v1.10.3) template.
-- Fist capital number is for number of tools, features updates.
+- Fist capital number is for number of tools & feature updates.
 - Second number is for some updates related with main features and small updates.
 - Third number is for bug-fixes.
