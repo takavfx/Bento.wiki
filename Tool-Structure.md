@@ -2,7 +2,7 @@
 - **python2.7libs**
     - This contains python packages or scripts.
     - Houdini will load and import this directory.
-        - Basically you don't have to append path to load each tool's modules.
+        - Basically you don't have to append pathes to load each tool's modules.
 - **toolbar**
     - This contains Houdini shelfset. In this code, it will be "Bento" shelfset.
     - Houdini will load automatically this shelf.
