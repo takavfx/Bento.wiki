@@ -1,7 +1,7 @@
 To keep development well managed, some knowledges to use Git system and GitHub service here are required. We don't force you to obey too much strict rule but firstly let us tell you some additional agreements for the moment.
 
 ## Requirements
-- Basic knowledges of Git-Flow and GiHub-Flow
+- Basic knowledges of Git-Flow and GitHub-Flow
 
 ## Rules for this project.
 - "master" branch is always release ready code.
