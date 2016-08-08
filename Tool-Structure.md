@@ -6,7 +6,7 @@
 - **toolbar**
     - This contains Houdini shelfset. In this code, it will be "Bento" shelfset.
     - Houdini will load automatically this shelf.
-- **pythonpanel**
+- **python_panel**
     - This contains Houdini Python Panel set.
     - Houdini will load automatically this shelf too.
 - **docs**
