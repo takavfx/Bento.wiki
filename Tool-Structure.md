@@ -1,4 +1,7 @@
 ## Specific directory
+- **config**
+    - This contains config and static files such as icons.
+
 - **python2.7libs**
     - This contains python packages or scripts.
     - Houdini will load and import this directory.
